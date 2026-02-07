@@ -217,25 +217,24 @@ $result = mysqli_query($conn, $query);
     }
     ?>
 
-    <div class="back-link-container">
-    <a href="index.php"
-        style="
-            display: block;
-            width: 120px;
-            margin: 20px auto;
-            padding: 8px 16px;
-            text-align: center;
-            background-color: #007bff;
-            color: #fff;
-            text-decoration: none;
-            border-radius: 4px;
-            font-weight: bold;
-        "
-        >Back</a>
-    </div>
-
 </tbody>
 </table>
-
+     <div class="back-link-container">
+        <a href="index.php"
+            style="
+                display: block;
+                width: 120px;
+                margin: 20px auto;
+                padding: 8px 16px;
+                text-align: center;
+                background-color: #007bff;
+                color: #fff;
+                text-decoration: none;
+                border-radius: 4px;
+                font-weight: bold;
+            "
+            >Back</a>
+        </div>
 </body>
 </html>
+
