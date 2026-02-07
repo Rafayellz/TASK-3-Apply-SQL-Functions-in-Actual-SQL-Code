@@ -846,14 +846,11 @@
                         <td style="text-align:center;"><a href="numeric_output.php?func=TRUNCATE" class="btn">View Output</a></td>
                     </tr>
 
-
-
                     <!-- Date  -->
                     <tr>
                         <td colspan="4" style="color:#0d47a1; text-align:center; font-weight:bold; padding:12px; border-radius:0;">
                             DATE FUNCTIONS
                         </td>
-                    </tr>
 
                     <tr>
                         <td class="function-name" style="text-align:center;">ADDDATE()</td>
@@ -926,6 +923,13 @@
                     </tr>
 
                     <tr>
+                        <td class="function-name" style="text-align:center;">DATE_FORMAT()</td>
+                        <td class="description" style="text-align:center;">Formats a date</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT DATE_FORMAT('2026-02-05','%M %d, %Y');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=DATE_FORMAT" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
                         <td class="function-name" style="text-align:center;">DATE_SUB()</td>
                         <td class="description" style="text-align:center;">Subtracts a time/date interval from a date and returns it</td>
                         <td style="text-align:center;"><code class="example-code">SELECT DATE_SUB('2026-02-05', INTERVAL 5 DAY);</code></td>
@@ -979,6 +983,223 @@
                         <td class="description" style="text-align:center;">Returns a date from a numeric date value</td>
                         <td style="text-align:center;"><code class="example-code">SELECT FROM_DAYS(738485);</code></td>
                         <td style="text-align:center;"><a href="datetime_output.php?func=FROM_DAYS" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">HOUR()</td>
+                        <td class="description" style="text-align:center;">Returns the hour part for a given datetime</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT HOUR('2026-02-05 14:23:45');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=HOUR" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">LAST_DAY()</td>
+                        <td class="description" style="text-align:center;">Extracts the last day of the month for a given date</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT LAST_DAY('2026-02-05');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=LAST_DAY" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">LOCALTIME()</td>
+                        <td class="description" style="text-align:center;">Returns the current date and time</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT LOCALTIME();</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=LOCALTIME" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">LOCALTIMESTAMP()</td>
+                        <td class="description" style="text-align:center;">Returns the current date and time</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT LOCALTIMESTAMP();</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=LOCALTIMESTAMP" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">MAKEDATE()</td>
+                        <td class="description" style="text-align:center;">Creates and returns a date based on a year and a day-of-year value</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT MAKEDATE(2026, 36);</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=MAKEDATE" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">MAKETIME()</td>
+                        <td class="description" style="text-align:center;">Creates and returns a time based on hour, minute, second</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT MAKETIME(12, 30, 45);</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=MAKETIME" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">MICROSECOND()</td>
+                        <td class="description" style="text-align:center;">Returns the microsecond part of a time/datetime</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT MICROSECOND('12:23:34.123456');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=MICROSECOND" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">MINUTE()</td>
+                        <td class="description" style="text-align:center;">Returns the minute part of a time/datetime</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT MINUTE('12:23:34');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=MINUTE" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">MONTH()</td>
+                        <td class="description" style="text-align:center;">Returns the month part for a given date</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT MONTH('2026-02-05');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=MONTH" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">MONTHNAME()</td>
+                        <td class="description" style="text-align:center;">Returns the name of the month for a given date</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT MONTHNAME('2026-02-05');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=MONTHNAME" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">NOW()</td>
+                        <td class="description" style="text-align:center;">Returns the current date and time</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT NOW();</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=NOW" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">PERIOD_ADD()</td>
+                        <td class="description" style="text-align:center;">Adds a specified number of months to a period</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT PERIOD_ADD(202602, 2);</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=PERIOD_ADD" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">PERIOD_DIFF()</td>
+                        <td class="description" style="text-align:center;">Returns the difference between two periods</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT PERIOD_DIFF(202602,202601);</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=PERIOD_DIFF" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">QUARTER()</td>
+                        <td class="description" style="text-align:center;">Returns the quarter of the year for a given date</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT QUARTER('2026-02-05');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=QUARTER" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">SECOND()</td>
+                        <td class="description" style="text-align:center;">Returns the seconds part of a time/datetime</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT SECOND('12:23:34');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=SECOND" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">SEC_TO_TIME()</td>
+                        <td class="description" style="text-align:center;">Returns a time value based on the specified seconds</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT SEC_TO_TIME(3600);</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=SEC_TO_TIME" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">STR_TO_DATE()</td>
+                        <td class="description" style="text-align:center;">Returns a date based on a string and a format</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT STR_TO_DATE('05,02,2026','%d,%m,%Y');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=STR_TO_DATE" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">SUBDATE()</td>
+                        <td class="description" style="text-align:center;">Subtracts a time/date interval from a date and returns it</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT SUBDATE('2026-02-05', INTERVAL 5 DAY);</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=SUBDATE" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">SUBTIME()</td>
+                        <td class="description" style="text-align:center;">Subtracts a time interval from a datetime and returns it</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT SUBTIME('12:00:00','01:30:00');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=SUBTIME" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">SYSDATE()</td>
+                        <td class="description" style="text-align:center;">Returns the current date and time</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT SYSDATE();</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=SYSDATE" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">TIME()</td>
+                        <td class="description" style="text-align:center;">Extracts the time part from a given time/datetime</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT TIME('2026-02-05 12:23:34');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=TIME" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">TIME_FORMAT()</td>
+                        <td class="description" style="text-align:center;">Formats a time by a specified format</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT TIME_FORMAT('12:23:34','%H:%i');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=TIME_FORMAT" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">TIME_TO_SEC()</td>
+                        <td class="description" style="text-align:center;">Converts a time value into seconds</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT TIME_TO_SEC('01:00:00');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=TIME_TO_SEC" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">TIMEDIFF()</td>
+                        <td class="description" style="text-align:center;">Returns the difference between two time/datetime expressions</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT TIMEDIFF('12:23:34','11:00:00');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=TIMEDIFF" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">TIMESTAMP()</td>
+                        <td class="description" style="text-align:center;">Returns a datetime value based on a date or datetime value</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT TIMESTAMP('2026-02-05','12:23:34');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=TIMESTAMP" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">TO_DAYS()</td>
+                        <td class="description" style="text-align:center;">Returns the number of days since date '0000-00-00'</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT TO_DAYS('2026-02-05');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=TO_DAYS" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">WEEK()</td>
+                        <td class="description" style="text-align:center;">Returns the week number for a given date</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT WEEK('2026-02-05');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=WEEK" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">WEEKDAY()</td>
+                        <td class="description" style="text-align:center;">Returns the weekday number for a given date</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT WEEKDAY('2026-02-05');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=WEEKDAY" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">WEEKOFYEAR()</td>
+                        <td class="description" style="text-align:center;">Returns the week number for a given date</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT WEEKOFYEAR('2026-02-05');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=WEEKOFYEAR" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">YEAR()</td>
+                        <td class="description" style="text-align:center;">Returns the year part for a given date</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT YEAR('2026-02-05');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=YEAR" class="btn">View Output</a></td>
+                    </tr>
+
+                    <tr>
+                        <td class="function-name" style="text-align:center;">YEARWEEK()</td>
+                        <td class="description" style="text-align:center;">Returns the year and week number for a given date</td>
+                        <td style="text-align:center;"><code class="example-code">SELECT YEARWEEK('2026-02-05');</code></td>
+                        <td style="text-align:center;"><a href="datetime_output.php?func=YEARWEEK" class="btn">View Output</a></td>
                     </tr>
 
                     <!-- Advanced  -->
